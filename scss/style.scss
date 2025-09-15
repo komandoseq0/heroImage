@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    font-size: 62.5%;
+    background-color: #333;
+}
+
+.nav {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 50px;
+    padding: 30px 30px;
+    background-color: none;
+    z-index: 5;
+
+    &__logo {
+        p {
+            font-size: 3.6em;
+        }
+    }
+
+    &__links {
+        display: flex;
+
+        p {
+            position: relative;
+            margin: 0px 10px;
+            font-size: 2.4em;
+        }
+
+        p::before {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: white;
+            content: '';
+            transition: .2s;
+        }
+
+        p::after {
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 0;
+            height: 2px;
+            background-color: white;
+            content: '';
+            transition: .3s;
+        }
+
+        p:hover::before {
+            width: 50%;
+        }
+
+        p:hover::after {
+            width: 50%;
+        }
+
+        a {
+            text-decoration: none;
+            color: white;
+        }
+    }
+}
+
+.heroImg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: 0;
+
+    &__shadow {
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 3;
+        height: 100%;
+        width: 100%;
+        background-color: rgba(0, 0, 0, .5);
+    }
+
+    &__photo {
+        height: 100%;
+        background-image: url(../garden-4647544_1920.jpg);
+        background-size: cover;
+        background-attachment: fixed;
+        background-position: center;
+    }
+
+    &__text {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 5;
+        text-align: center;
+
+        h1 {
+            margin-bottom: 10px;
+            font-size: 3.6em;
+            color: white;
+        }
+
+        p {
+            font-size: 2em;
+            color: white;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 15px 25px;
+            border: 3px solid #B946B7;
+            border-radius: 15px;
+            background: #B946B7;
+            color: white;
+            text-transform: uppercase;
+            transition: background .3s , padding .3s;
+        }
+
+        button:hover {
+            padding: 20px 30px;
+            background: none;
+        }
+    }
+}
